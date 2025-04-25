@@ -1,4 +1,4 @@
-# Documentación del Proyecto: Sistema de Gestión de Espacios (a pensar nombre)
+# Sistema de Gestión de Espacios (a pensar nombre)
 
 ## 1. Registro y Novedades del Equipo
 
