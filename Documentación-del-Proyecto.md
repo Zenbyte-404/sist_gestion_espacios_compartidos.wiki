@@ -9,6 +9,7 @@
 - **Tarantino, Jose** 
 - **Gibaut Carrizo, Fabricio Agustín** 
 - **Perisset, Ricardo Fabián** 
+- **Casarino, Mariano Ezequiel** 
 
 ### Reuniones realizadas
 - 
