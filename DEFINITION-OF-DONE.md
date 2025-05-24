@@ -1,7 +1,6 @@
 # 🎃 ¡Bienvenido a la Definition of Done de **Reservita**! ✅
 
-Este documento establece los criterios mínimos que deben cumplirse para considerar que una funcionalidad está **completamente terminada** dentro del sistema de gestión de reservas **Reservita**.  
-Nuestro objetivo es garantizar **calidad, consistencia y claridad** en cada entrega.
+
 
 
 ---
