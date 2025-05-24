@@ -1,8 +1,4 @@
-# 🎃 ¡Bienvenido a la Definition of Done de **Reservita**! ✅
-
-
-
-
+# 🎃Definition of Done✅
 ---
 
 ## 📋 Criterios de Definition of Done
@@ -12,7 +8,7 @@
      **HOME**, **REGISTRO e INICIO DE SESIÓN** (formularios), **GESTIÓN DE DATOS**, **DASHBOARD**, **QUIÉNES SOMOS**.
 
 2. ✅ **Pruebas completas**
-   - Se testearon los flujos principales del sistema.
+   - Diseño paso las pruebas.
    - No se detectan errores críticos que impidan su uso.
 
 3. ✅ **Interfaz validada**
@@ -35,6 +31,4 @@
      - Lista de Participantes Activos. 
 
 ---
-
-> 🎯 Con esto aseguramos que cada parte del sistema esté **lista para producción**, con la mejor calidad posible.
 
