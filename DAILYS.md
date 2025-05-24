@@ -1,0 +1,16 @@
+# 💬 Dailys DEL EQUIPO
+
+Como parte de nuestra metodología de trabajo, realizamos reuniones cada una semana tambien llamadas como (dailys) para:
+
+- Compartir el avance individual de cada integrante.
+- Identificar bloqueos o dificultades, de ser asi ayudar al **integrante**.
+- Definir objetivo de cada participante de la tarea a realizar.
+
+
+## 🗓️ Detalles de las reuniones
+
+- 📍 **Modalidad:** Virtual, mediante Google Meet.
+- 📅 **Frecuencia:** Una vez por semana, los días **martes**.
+- 🤝 **Participantes:** Todos los miembros del equipo.
+
+Esto nos permite mantener un orden **constante** y mantener al día las actividades del **trabajo**.
