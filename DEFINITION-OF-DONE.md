@@ -1,5 +1,13 @@
 # 🎃Definition of Done✅
 ---
+ ✅ **Documentación técnica**
+   - Se documentó la funcionalidad en la **Wiki del proyecto**, incluyendo:
+     - Objetivo del software y nombre del mismo para el sistema de espacios compartidos.
+     - Maqueta.
+     - Documento IEEE830.
+     - Historias De Usuarios.
+     - Milestone.
+     - Lista de Participantes Activos. 
 
 ## 📋 Criterios de Definition of Done
 
@@ -22,13 +30,8 @@
 5. ✅ **Deploy en entorno de prueba**
    - La funcionalidad fue **subida a staging** y verificada correctamente por el equipo.
 
-6. ✅ **Documentación técnica**
-   - Se documentó la funcionalidad en la **Wiki del proyecto**, incluyendo:
-     - Maqueta.
-     - Documento IEEE830.
-     - Historias De Usuarios.
-     - Milestone.
-     - Lista de Participantes Activos. 
+7. ✅ **Se arregla problemas de rendimiento de la web para que pase los estandares**
+  - Se arreglo problema de rendimiento y se agrega buenas practicas
 
 ---
 
