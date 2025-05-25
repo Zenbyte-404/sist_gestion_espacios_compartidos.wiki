@@ -1,11 +1,4 @@
-# ✨ Historias de Usuario 🧠💡
 
-En esta sección se presentan las **historias de usuario**, las cuales describen de forma clara y sencilla las funcionalidades que debe tener el sistema desde la perspectiva del usuario final.  
-Cada historia está enfocada en las **necesidades, objetivos y acciones** que los usuarios pueden realizar dentro de la aplicación o plataforma.  
-
----
-
-## 📘 Historias de Usuario
 # ✨ Historias de Usuario 🧠💡
 
 En esta sección se presentan las **historias de usuario**, que describen de forma clara y sencilla las funcionalidades que debe tener el sistema desde las distintas perspectivas de uso.  
