@@ -14,3 +14,9 @@ Como parte de nuestra metodología de trabajo, realizamos reuniones cada una sem
 - 🤝 **Participantes:** Todos los miembros del equipo.
 
 Esto nos permite mantener un orden **constante** y mantener al día las actividades del **trabajo**.
+
+##
+REUNION 25/04 SE REPARTEN LAS TAREAS A CADA INTEGRANTE DEL GRUPO.
+##
+
+REUNION 30/05 PLANIFICACION Y TEST DE RENDIMIENTO DE LA WEB, AJUSTES DE README, Y DOCUMENTO IEE830, COMO TAMBIEN REAJUSTAMIENTO DEL NAV
