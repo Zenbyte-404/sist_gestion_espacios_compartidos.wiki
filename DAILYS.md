@@ -20,6 +20,10 @@ REUNION 25/04 SE REPARTEN LAS TAREAS A CADA INTEGRANTE DEL GRUPO.
 ##
 
 REUNION 30/05 PLANIFICACION Y TEST DE RENDIMIENTO DE LA WEB, AJUSTES DE README, Y DOCUMENTO IEE830, COMO TAMBIEN REAJUSTAMIENTO DEL NAV
-
+3/06/25
 ![image](https://github.com/user-attachments/assets/73d2b082-5400-4261-8c05-8c39953705c3)
 Salió ganador nuestro scrum master favorito José Tiranti
+se organiza toda la wiki
+se organizacion de team 
+milestone 
+y de la maqueta
