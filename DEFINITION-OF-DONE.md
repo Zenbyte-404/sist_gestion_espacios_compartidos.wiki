@@ -34,4 +34,13 @@
   - Se arreglo problema de rendimiento y se agrega buenas practicas
 
 ---
+✅ Mejora y prueba de rendimiento
+
+Se identificaron y solucionaron problemas de rendimiento en la web.
+
+Se implementaron buenas prácticas para optimizar tiempos de carga, uso eficiente de recursos y experiencia fluida.
+
+La aplicación pasó con éxito las pruebas de rendimiento, cumpliendo con los estándares establecidos.
+
+
 
