@@ -10,7 +10,6 @@ Como parte de nuestra metodología de trabajo, realizamos reuniones cada una sem
 ## 🗓️ Detalles de las reuniones
 
 - 📍 **Modalidad:** Virtual, mediante Google Meet.
-- 📅 **Frecuencia:** Una vez por semana, los días **martes**.
 - 🤝 **Participantes:** Todos los miembros del equipo.
 
 Esto nos permite mantener un orden **constante** y mantener al día las actividades del **trabajo**.
@@ -27,3 +26,6 @@ se organiza toda la wiki
 se organizacion de team 
 milestone 
 y de la maqueta
+
+8/06/25
+se controla que todo este en orden y se resuelven conflictos como tambien arreglando errores de merge. Se deja todo registrado para mandar todo a produccion
