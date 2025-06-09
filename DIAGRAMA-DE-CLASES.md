@@ -98,10 +98,9 @@ Vincula a un usuario con un espacio en una fecha y horario determinados.
 ## Relaciones Entre Clases
 
 - `Reservante` hereda de `Usuario`.
-- `Administrador` (opcionalmente) también puede heredar de `Usuario`.
 - Un `Usuario` puede tener muchas `Reservas` (1:N).
 - Un `Espacio` puede tener muchas `Reservas` (1:N).
-- Cada `Reserva` está asociada a **un solo** `Usuario` y **un solo** `Espacio`.
+- Cada `Reserva` está asociada a un solo `Usuario` y un solo `Espacio`.
 
 ---
 
