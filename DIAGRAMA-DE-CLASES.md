@@ -1,5 +1,8 @@
-##Diagrama de clases completo en drive
+## Diagrama de clases completo en drive
+
+
 [ver diagrama de clases](https://drive.google.com/file/d/1_cUcTJXCgM4IIvoanAHLrvaWTIEE6GQs/view?usp=sharing)
+
 # Diseño del Sistema de Reservas de Espacios
 
 
