@@ -13,7 +13,7 @@ En este documento encontrarás:
 
 ## 📥 Descarga directa del documento:
 
-Puedes descargar el PDF con los casos de uso haciendo clic en el siguiente enlace:
-👉 [Descargar Casos de Uso – Reservita (PDF)](https://drive.google.com/uc?export=download&id=ID_DEL_ARCHIVO)
+[Documento sin título (1).pdf](https://github.com/user-attachments/files/20648496/Documento.sin.titulo.1.pdf)
+
 
 
