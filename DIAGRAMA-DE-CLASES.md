@@ -3,7 +3,6 @@
 
 [ver diagrama de clases](https://drive.google.com/file/d/1_cUcTJXCgM4IIvoanAHLrvaWTIEE6GQs/view?usp=sharing)
 
-# Diseño del Sistema de Reservas de Espacios
 
 
 ## Clases Principales y Relaciones
