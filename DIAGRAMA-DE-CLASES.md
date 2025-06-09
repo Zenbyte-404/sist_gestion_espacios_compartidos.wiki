@@ -1,14 +1,14 @@
 En esta seccion se presenta el digrama de clases de nuestro sitio
 [Diagrama de clases en drive](https://drive.google.com/file/d/16sO67OZ1hcUR8njCtrPXFGbDtlGS5-r6/view?usp=sharing)
-# 📘 Diseño del Sistema de Reservas de Espacios
+# Diseño del Sistema de Reservas de Espacios
 
-## 🧩 Descripción General
+## Descripción General
 
 Este sistema tiene como objetivo permitir que usuarios (principalmente estudiantes y docentes) puedan reservar espacios físicos como salas de estudio o laboratorios dentro de una institución. El sistema también contempla la administración de estos espacios y la gestión de usuarios por parte de un administrador.
 
 ---
 
-## 📚 Clases Principales y Relaciones
+## Clases Principales y Relaciones
 
 ### 1. **Usuario**
 Representa a cualquier persona que utiliza el sistema, ya sea para reservar o administrar.
@@ -98,27 +98,4 @@ Vincula a un usuario con un espacio en una fecha y horario determinados.
 
 ---
 
-## 📝 Consideraciones de Seguridad
-
-- Las contraseñas deben ser almacenadas como hashes seguros.
-- Solo los usuarios autenticados pueden reservar espacios.
-- El administrador tiene acceso restringido para tareas de gestión.
-
----
-
-## 📌 Próximos Pasos
-
-- Implementación del modelo en base de datos relacional.
-- Desarrollo de interfaz web o móvil.
-- Integración de sistema de notificaciones (email o push).
-- Validación de solapamientos de horarios en las reservas.
-
----
-
-## ✍️ Autores
-
-- Nicolás Menón  
-*(Completa con tus compañeros si es grupal)*
-
----
 
