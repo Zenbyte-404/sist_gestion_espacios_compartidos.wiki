@@ -1,11 +1,6 @@
 [Diagrama de clases en drive](https://drive.google.com/file/d/1_cUcTJXCgM4IIvoanAHLrvaWTIEE6GQs/view?usp=sharing)
 # Diseño del Sistema de Reservas de Espacios
 
-## Descripción General
-
-Este sistema tiene como objetivo permitir que usuarios (principalmente estudiantes y docentes) puedan reservar espacios físicos como salas de estudio o laboratorios dentro de una institución. El sistema también contempla la administración de estos espacios y la gestión de usuarios por parte de un administrador.
-
----
 
 ## Clases Principales y Relaciones
 
@@ -21,18 +16,22 @@ Representa a cualquier persona que utiliza el sistema, ya sea para reservar o ad
 | tipo           | string   | Rol del usuario: estudiante, docente, admin |
 
 **Métodos**:
+- `__init__()`
 - `iniciarSesion()`
 - `cerrarSesion()`
-
+- `getters()`
+- `setters()`
 ---
 
 ### 2. **Reservante (hereda de Usuario)**
 Usuario que puede realizar y cancelar reservas.
 
 **Métodos**:
+- `__init__()`
 - `reservarEspacio()`
 - `cancelarReserva()`
-
+- `getters()`
+- `setters()`
 ---
 
 ### 3. **Administrador**  
@@ -45,10 +44,12 @@ Encargado de la gestión general del sistema.
 | nombre   | string |
 
 **Métodos**:
+- `__init__()`
 - `gestionarUsuarios()`
 - `gestionarEspacios()`
 - `verReportes()`
-
+- `getters()`
+- `setters()`
 ---
 
 ### 4. **Espacio**
@@ -63,9 +64,11 @@ Representa un lugar físico disponible para ser reservado.
 | ubicacion   | string   | Ubicación física del espacio               |
 
 **Métodos**:
+- `__init__()`
 - `verDisponibilidad()`
 - `actualizarInfo()`
-
+- `getters()`
+- `setters()`
 ---
 
 ### 5. **Reserva**
@@ -82,12 +85,14 @@ Vincula a un usuario con un espacio en una fecha y horario determinados.
 | idEspacio (FK)| int     | Espacio reservado                      |
 
 **Métodos**:
+- `__init__()`
 - `confirmar()`
 - `cancelar()`
-
+- `getters()`
+- `setters()`
 ---
 
-## 🔗 Relaciones Entre Clases
+## Relaciones Entre Clases
 
 - `Reservante` **hereda** de `Usuario`.
 - `Administrador` (opcionalmente) también puede heredar de `Usuario`.
