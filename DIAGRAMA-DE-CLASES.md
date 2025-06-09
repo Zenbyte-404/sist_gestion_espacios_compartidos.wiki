@@ -1,0 +1,1 @@
+En esta seccion se presenta el digrama de clases de nuestro sitio
