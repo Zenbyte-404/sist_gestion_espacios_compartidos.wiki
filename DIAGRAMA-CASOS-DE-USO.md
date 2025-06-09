@@ -1,4 +1,7 @@
 ## 📊 Diagrama de Casos de Uso
+Podés ver el archivo desde Drive con el siguiente enlace:
+
+➡️[Diagrama de casos](https://drive.google.com/file/d/1Vd6jDk2hdto6BsWLZ9mGA6paxcfvItTJ/view?usp=sharing)
 
 Podés descargar el diagrama de casos de uso del sistema desde el siguiente enlace:
 
